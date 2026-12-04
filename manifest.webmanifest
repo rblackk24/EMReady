@@ -1,0 +1,1 @@
+{"name": "EMReady", "short_name": "EMReady", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#c8312b", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
